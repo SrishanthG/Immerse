@@ -1,0 +1,39 @@
+.title {
+  display: inline;
+  float: left;
+  margin: 0;
+}
+
+.signUp,
+.logIn {
+  display: inline-block;
+  padding: 10px;
+  border-radius: 9999px;
+  margin-left: 10px;
+  text-decoration: none;
+}
+
+.signUp {
+  background-color: #3294c3;
+  color: #fbfafa;
+}
+
+.logIn {
+  border: 1px solid #3b3c48;
+  color: #3b3c48;
+}
+
+.navbar {
+  display: flow-root;
+  text-align: right;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background-color: #fff;
+  border-bottom: 2px solid #e5e7eb;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 8%);
+  padding-block: 20px;
+  padding-inline: 20px;
+}
