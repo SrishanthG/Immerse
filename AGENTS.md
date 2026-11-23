@@ -10,6 +10,7 @@ Immerse recommends media for language-learning immersion based on proficiency, g
 - `public/` holds static assets served directly by Vite.
 - Root configuration includes `vite.config.ts`, `tsconfig*.json`, and `.oxlintrc.json`.
 - `dist/` is generated build output and is ignored by Git.
+- `src/styles/` contains styling for components
 
 ## Build, Test, and Development Commands
 
