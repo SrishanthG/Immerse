@@ -1,6 +1,8 @@
-import styles from '../styles/Hero.module.css'
+import type { ReactElement } from 'react';
+import { Link } from 'react-router';
+import styles from '../styles/Hero.module.css';
 
-function Hero() {
+function Hero(): ReactElement {
   return (
     <section className={styles.hero} aria-label='Hero'>
       <div>
@@ -11,10 +13,10 @@ function Hero() {
           various media based on their level and interests. We have over
           [insert number here] movies, TV shows, and so much more. Try it out for yourself today!
         </p>
-        <a href="#" className={styles.getStarted}>Get Started Today!</a>
+        <Link to='/auth/sign-up' className={styles.getStarted}>Get Started Today!</Link>
       </div>
     </section>
   );
 }
 
-export default Hero
+export default Hero;
