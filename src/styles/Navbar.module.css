@@ -2,7 +2,7 @@
   display: inline;
   float: left;
   margin: 0;
-  color: black;
+  color: #3b3c48;
 }
 
 .signUp,
@@ -32,7 +32,7 @@
   left: 0;
   right: 0;
   z-index: 100;
-  background-color: #fff;
+  background-color: #fbfafa;
   border-bottom: 0.125rem solid #e5e7eb;
   box-shadow: 0 0.125rem 0.375rem rgb(0 0 0 / 8%);
   padding-block: 1.25rem;
