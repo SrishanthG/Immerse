@@ -1,6 +1,12 @@
+import MainNavbar from './MainNavbar.tsx'
+import Hero from './Hero.tsx'
+
 function Home() {
   return (
-    <h1>Test</h1>
+    <>
+      <MainNavbar />
+        <Hero />
+    </>
   );
 }
 
