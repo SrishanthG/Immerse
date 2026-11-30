@@ -1,0 +1,22 @@
+.authForm {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 20%;
+  margin-inline: auto;
+}
+
+.authFormInput {
+  height: 2rem;
+  margin-bottom: 1rem;
+  border-radius: 9px;
+  border-style: solid;
+}
+
+.authFormButton {
+    margin-top: 1rem;
+    height: 2rem;
+}
+
+.authFormTitle {
+    text-align: center;
+}

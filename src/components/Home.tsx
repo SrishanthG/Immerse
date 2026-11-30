@@ -1,13 +1,10 @@
-import MainNavbar from './MainNavbar.tsx'
-import Hero from './Hero.tsx'
+import type { ReactElement } from 'react';
+import Hero from './Hero.tsx';
 
-function Home() {
+function Home(): ReactElement {
   return (
-    <>
-      <MainNavbar />
-        <Hero />
-    </>
+    <Hero />
   );
 }
 
-export default Home
+export default Home;
