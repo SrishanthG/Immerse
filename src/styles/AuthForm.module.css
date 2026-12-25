@@ -1,7 +1,7 @@
 .authForm {
   display: grid;
   grid-template-columns: 1fr;
-  width: 20%;
+  width: 25%;
   margin-inline: auto;
 }
 
@@ -10,6 +10,12 @@
   margin-bottom: 1rem;
   border-radius: 9px;
   border-style: solid;
+}
+
+.forgotPasswordLink {
+  color: #3294c3;
+  justify-self: end;
+  margin-right: 2rem;
 }
 
 .authFormButton {

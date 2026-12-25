@@ -1,4 +1,5 @@
 import type { ReactElement, SubmitEvent } from 'react';
+import { Link } from "react-router";
 import styles from '../styles/AuthForm.module.css';
 
 interface AuthFormProps {
@@ -21,6 +22,11 @@ function AuthForm({ mode }: AuthFormProps): ReactElement {
       <input className={styles.authFormInput} id='username' name='username' type='text' autoComplete='username' />
       <label htmlFor='password'>Password</label>
       <input className={styles.authFormInput} id='password' name='password' type='password' autoComplete={mode === 'log-in' ? 'current-password' : 'new-password'} />
+      {mode === "log-in" && (
+        <Link to="/auth/forgot-password" className={styles.forgotPasswordLink}>
+          Forgot password?
+        </Link>
+      )}
       <button className={styles.authFormButton} type='submit'>{title}</button>
     </form>
   );
