@@ -4,6 +4,7 @@ body:has(.page) {
 
 .page {
   color: #3b3c48;
+  padding-inline-start: 1.6rem;
 }
 
 .page > h1 {
@@ -19,6 +20,7 @@ body:has(.page) {
 .progressBar {
   display: block;
   inline-size: min(100%, 32rem);
+  block-size: 2em;
   accent-color: #3294c3;
   pointer-events: none;
   margin-block-end: 1.5rem;
