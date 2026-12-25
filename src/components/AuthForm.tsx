@@ -1,4 +1,6 @@
 import type { ReactElement, SubmitEvent } from 'react';
+import { useNavigate } from "react-router";
+import type { NavigateFunction } from "react-router";
 import styles from '../styles/AuthForm.module.css';
 
 interface AuthFormProps {
@@ -6,6 +8,7 @@ interface AuthFormProps {
 }
 
 function AuthForm({ mode }: AuthFormProps): ReactElement {
+  const navigate: NavigateFunction = useNavigate();
   const title: string = mode === 'log-in' ? 'Log In' : 'Sign Up';
 
   return (
@@ -13,6 +16,10 @@ function AuthForm({ mode }: AuthFormProps): ReactElement {
       className={styles.authForm}
       onSubmit={(event: SubmitEvent<HTMLFormElement>): void => {
         event.preventDefault();
+        if (mode === "sign-up") {
+          void navigate("/onboarding");
+          return;
+        }
         window.location.reload();
       }}
     >

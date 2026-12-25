@@ -6,6 +6,8 @@ import './styles/index.css';
 import Home from './components/Home.tsx';
 import Auth from './components/Auth.tsx';
 import MainNavbar from './components/MainNavbar.tsx';
+import NotFoundError from './components/NotFoundError.tsx';
+import Onboarding from './components/Onboarding.tsx';
 
 const router = createBrowserRouter([
   {
@@ -26,6 +28,14 @@ const router = createBrowserRouter([
         path: '/auth/:mode',
         element: <Auth />,
       },
+      {
+        path: "/onboarding",
+        element: <Onboarding/>
+      },
+      {
+        path: "/*",
+        element: <NotFoundError/>
+      }
     ],
   },
 ]);
