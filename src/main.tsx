@@ -5,6 +5,7 @@ import { RouterProvider } from 'react-router/dom';
 import './styles/index.css';
 import Home from './components/Home.tsx';
 import Auth from './components/Auth.tsx';
+import ForgotPassword from "./components/ForgotPassword.tsx";
 import MainNavbar from './components/MainNavbar.tsx';
 import NotFoundError from './components/NotFoundError.tsx';
 import Onboarding from './components/Onboarding.tsx';
@@ -23,6 +24,10 @@ const router = createBrowserRouter([
       {
         path: '/',
         element: <Home />,
+      },
+      {
+        path: "/auth/forgot-password",
+        element: <ForgotPassword />,
       },
       {
         path: '/auth/:mode',

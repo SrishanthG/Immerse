@@ -9,7 +9,16 @@
   text-align: center;
 }
 
+.headingIntro {
+  color: #3b3c48;
+}
+
+.headingMain {
+  color: #3294c3;
+}
+
 .description {
+  color: #929bd0;
   width: 22rem;
   max-width: 100%;
   margin-inline: auto;
