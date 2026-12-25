@@ -1,0 +1,90 @@
+.description {
+  color: #3b3c48;
+  color: color-mix(in srgb, #929bd0 40%, #3b3c48);
+}
+
+.inputLabel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.375rem;
+}
+
+.onboardingInput {
+  inline-size: 20%;
+  min-inline-size: min(12rem, 100%);
+  height: 1.5em;
+  width: 15rem;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  padding-block: 0;
+  color: #3b3c48;
+  background-color: #fbfafa;
+  border-color: #3b3c48;
+  border-style: solid;
+  border-radius: 0;
+}
+
+.onboardingInput:focus-visible,
+.optionButton:focus-visible {
+  outline: 2px solid #3294c3;
+  outline-offset: 2px;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.genreOptions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  max-inline-size: 32rem;
+}
+
+.optionButton {
+  padding: 0.625rem 1.25rem;
+  border: 0.125rem solid #e5e7eb;
+  border-radius: 0.5rem;
+  background-color: #fbfafa;
+  color: #3b3c48;
+  box-shadow: 0 0.25rem 0 #e5e7eb;
+  cursor: pointer;
+  font: inherit;
+  transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+}
+
+.genreOptions .optionButton {
+  padding-inline: clamp(0.375rem, 2vw, 1.25rem);
+  overflow-wrap: anywhere;
+}
+
+.optionButton[aria-pressed="true"] {
+  border-color: #3294c3;
+  background-color: #e5e7eb;
+  box-shadow: 0 0.25rem 0 #3294c3;
+}
+
+.optionButton:enabled:active {
+  transform: translateY(0.25rem) scaleY(0.98);
+  box-shadow: 0 0 0 transparent;
+  transition-duration: 80ms;
+}
+
+.optionButton:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .optionButton {
+    transition: none;
+  }
+
+  .optionButton:enabled:active {
+    transform: none;
+    transition: none;
+  }
+}
